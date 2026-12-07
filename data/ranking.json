@@ -1,8 +1,8 @@
 {
   "source": "tennisexplorer.com",
-  "sourceUrl": "https://www.tennisexplorer.com/ranking/atp-men/?date=2026-11-30",
-  "rankingDate": "2026-11-30",
-  "updatedAt": "2026-12-01T09:08:18.419Z",
+  "sourceUrl": "https://www.tennisexplorer.com/ranking/atp-men/?date=2026-12-07",
+  "rankingDate": "2026-12-07",
+  "updatedAt": "2026-12-07T14:17:32.142Z",
   "count": 500,
   "players": [
     {
@@ -2075,6 +2075,17 @@
     },
     {
       "rank": 189,
+      "name": "Kilian Feldbausch",
+      "country": "SUI",
+      "countryName": "switzerland",
+      "points": 302,
+      "movement": null,
+      "playerKey": "feldbausch",
+      "playerId": "feldbausch",
+      "league": "ATP"
+    },
+    {
+      "rank": 190,
       "name": "Alexis Galarneau",
       "country": "CAN",
       "countryName": "canada",
@@ -2085,7 +2096,7 @@
       "league": "ATP"
     },
     {
-      "rank": 190,
+      "rank": 191,
       "name": "Tristan Boyer",
       "country": "USA",
       "countryName": "usa",
@@ -2096,7 +2107,7 @@
       "league": "ATP"
     },
     {
-      "rank": 191,
+      "rank": 192,
       "name": "Manuel La Serna Juan",
       "country": "ARG",
       "countryName": "argentina",
@@ -2107,7 +2118,7 @@
       "league": "ATP"
     },
     {
-      "rank": 192,
+      "rank": 193,
       "name": "Keegan Smith",
       "country": "USA",
       "countryName": "usa",
@@ -2118,7 +2129,7 @@
       "league": "ATP"
     },
     {
-      "rank": 193,
+      "rank": 194,
       "name": "David Jorda Sanchis",
       "country": "ESP",
       "countryName": "spain",
@@ -2129,7 +2140,7 @@
       "league": "ATP"
     },
     {
-      "rank": 194,
+      "rank": 195,
       "name": "Timofey Skatov",
       "country": "KAZ",
       "countryName": "kazakhstan",
@@ -2140,7 +2151,7 @@
       "league": "ATP"
     },
     {
-      "rank": 195,
+      "rank": 196,
       "name": "Luka Pavlovic",
       "country": "FRA",
       "countryName": "france",
@@ -2148,17 +2159,6 @@
       "movement": null,
       "playerKey": "pavlovic-c059e",
       "playerId": "pavlovic-c059e",
-      "league": "ATP"
-    },
-    {
-      "rank": 196,
-      "name": "Kilian Feldbausch",
-      "country": "SUI",
-      "countryName": "switzerland",
-      "points": 288,
-      "movement": null,
-      "playerKey": "feldbausch",
-      "playerId": "feldbausch",
       "league": "ATP"
     },
     {
@@ -2196,6 +2196,17 @@
     },
     {
       "rank": 200,
+      "name": "Valerio Aboian",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 282,
+      "movement": null,
+      "playerKey": "aboian-f7ddc",
+      "playerId": "aboian-f7ddc",
+      "league": "ATP"
+    },
+    {
+      "rank": 201,
       "name": "Henry Searle",
       "country": "GBR",
       "countryName": "great britain",
@@ -2206,7 +2217,7 @@
       "league": "ATP"
     },
     {
-      "rank": 201,
+      "rank": 202,
       "name": "John Wolf Jeffrey",
       "country": "USA",
       "countryName": "usa",
@@ -2217,7 +2228,7 @@
       "league": "ATP"
     },
     {
-      "rank": 202,
+      "rank": 203,
       "name": "Franco Roncadelli",
       "country": "URU",
       "countryName": "uruguay",
@@ -2228,7 +2239,7 @@
       "league": "ATP"
     },
     {
-      "rank": 203,
+      "rank": 204,
       "name": "Matteo Martineau",
       "country": "FRA",
       "countryName": "france",
@@ -2239,7 +2250,7 @@
       "league": "ATP"
     },
     {
-      "rank": 204,
+      "rank": 205,
       "name": "Tomas Barrios Vera Marcelo",
       "country": "CHI",
       "countryName": "chile",
@@ -2247,17 +2258,6 @@
       "movement": null,
       "playerKey": "barrios-vera",
       "playerId": "barrios-vera",
-      "league": "ATP"
-    },
-    {
-      "rank": 205,
-      "name": "Braden Shick",
-      "country": "USA",
-      "countryName": "usa",
-      "points": 278,
-      "movement": null,
-      "playerKey": "shick-9f067",
-      "playerId": "shick-9f067",
       "league": "ATP"
     },
     {
@@ -2306,6 +2306,17 @@
     },
     {
       "rank": 210,
+      "name": "Facundo Mena",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 273,
+      "movement": null,
+      "playerKey": "mena-99e7a",
+      "playerId": "mena-99e7a",
+      "league": "ATP"
+    },
+    {
+      "rank": 211,
       "name": "Rio Noguchi",
       "country": "JPN",
       "countryName": "japan",
@@ -2316,7 +2327,7 @@
       "league": "ATP"
     },
     {
-      "rank": 211,
+      "rank": 212,
       "name": "Oliver Tarvet",
       "country": "GBR",
       "countryName": "great britain",
@@ -2327,7 +2338,7 @@
       "league": "ATP"
     },
     {
-      "rank": 212,
+      "rank": 213,
       "name": "Pol Martin Tiffon",
       "country": "ESP",
       "countryName": "spain",
@@ -2338,7 +2349,7 @@
       "league": "ATP"
     },
     {
-      "rank": 213,
+      "rank": 214,
       "name": "Kimmer Coppejans",
       "country": "BEL",
       "countryName": "belgium",
@@ -2349,7 +2360,29 @@
       "league": "ATP"
     },
     {
-      "rank": 214,
+      "rank": 215,
+      "name": "Felipe Meligeni Rodrigues Alves",
+      "country": "BRA",
+      "countryName": "brazil",
+      "points": 264,
+      "movement": null,
+      "playerKey": "meligeni-rodrigues-alves",
+      "playerId": "meligeni-rodrigues-alves",
+      "league": "ATP"
+    },
+    {
+      "rank": 216,
+      "name": "Braden Shick",
+      "country": "USA",
+      "countryName": "usa",
+      "points": 264,
+      "movement": null,
+      "playerKey": "shick-9f067",
+      "playerId": "shick-9f067",
+      "league": "ATP"
+    },
+    {
+      "rank": 217,
       "name": "Andres Andrade",
       "country": "ECU",
       "countryName": "ecuador",
@@ -2360,18 +2393,7 @@
       "league": "ATP"
     },
     {
-      "rank": 215,
-      "name": "Liam Broady",
-      "country": "GBR",
-      "countryName": "great britain",
-      "points": 261,
-      "movement": null,
-      "playerKey": "broady-9ff27",
-      "playerId": "broady-9ff27",
-      "league": "ATP"
-    },
-    {
-      "rank": 216,
+      "rank": 218,
       "name": "Matthew Dellavedova",
       "country": "AUS",
       "countryName": "australia",
@@ -2382,7 +2404,7 @@
       "league": "ATP"
     },
     {
-      "rank": 217,
+      "rank": 219,
       "name": "Colton Smith",
       "country": "USA",
       "countryName": "usa",
@@ -2393,7 +2415,7 @@
       "league": "ATP"
     },
     {
-      "rank": 218,
+      "rank": 220,
       "name": "Raul Brancaccio",
       "country": "ITA",
       "countryName": "italy",
@@ -2404,7 +2426,18 @@
       "league": "ATP"
     },
     {
-      "rank": 219,
+      "rank": 221,
+      "name": "Liam Broady",
+      "country": "GBR",
+      "countryName": "great britain",
+      "points": 255,
+      "movement": null,
+      "playerKey": "broady-9ff27",
+      "playerId": "broady-9ff27",
+      "league": "ATP"
+    },
+    {
+      "rank": 222,
       "name": "Remy Bertola",
       "country": "SUI",
       "countryName": "switzerland",
@@ -2415,7 +2448,7 @@
       "league": "ATP"
     },
     {
-      "rank": 220,
+      "rank": 223,
       "name": "Ilya Ivashka",
       "country": "BLR",
       "countryName": "belarus",
@@ -2426,7 +2459,7 @@
       "league": "ATP"
     },
     {
-      "rank": 221,
+      "rank": 224,
       "name": "Aidan Mayo",
       "country": "USA",
       "countryName": "usa",
@@ -2437,7 +2470,7 @@
       "league": "ATP"
     },
     {
-      "rank": 222,
+      "rank": 225,
       "name": "Thiago Monteiro",
       "country": "BRA",
       "countryName": "brazil",
@@ -2448,7 +2481,7 @@
       "league": "ATP"
     },
     {
-      "rank": 223,
+      "rank": 226,
       "name": "Alex Barrena",
       "country": "ARG",
       "countryName": "argentina",
@@ -2459,18 +2492,29 @@
       "league": "ATP"
     },
     {
-      "rank": 224,
-      "name": "Facundo Mena",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 251,
+      "rank": 227,
+      "name": "Daniel Rincon",
+      "country": "ESP",
+      "countryName": "spain",
+      "points": 252,
       "movement": null,
-      "playerKey": "mena-99e7a",
-      "playerId": "mena-99e7a",
+      "playerKey": "rincon-d1dab",
+      "playerId": "rincon-d1dab",
       "league": "ATP"
     },
     {
-      "rank": 225,
+      "rank": 228,
+      "name": "Stefan Kozlov",
+      "country": "USA",
+      "countryName": "usa",
+      "points": 251,
+      "movement": null,
+      "playerKey": "kozlov",
+      "playerId": "kozlov",
+      "league": "ATP"
+    },
+    {
+      "rank": 229,
       "name": "(2002) Sharipov Marat",
       "country": "RUS",
       "countryName": "russia",
@@ -2481,7 +2525,7 @@
       "league": "ATP"
     },
     {
-      "rank": 226,
+      "rank": 230,
       "name": "Alberto Olivieri Genaro",
       "country": "ARG",
       "countryName": "argentina",
@@ -2492,7 +2536,18 @@
       "league": "ATP"
     },
     {
-      "rank": 227,
+      "rank": 231,
+      "name": "Philip Henning",
+      "country": "RSA",
+      "countryName": "rsa",
+      "points": 250,
+      "movement": null,
+      "playerKey": "henning-421d6",
+      "playerId": "henning-421d6",
+      "league": "ATP"
+    },
+    {
+      "rank": 232,
       "name": "Maxim Mrva",
       "country": "CZE",
       "countryName": "czech republic",
@@ -2503,29 +2558,7 @@
       "league": "ATP"
     },
     {
-      "rank": 228,
-      "name": "Max Houkes",
-      "country": "NED",
-      "countryName": "netherlands",
-      "points": 248,
-      "movement": null,
-      "playerKey": "houkes",
-      "playerId": "houkes",
-      "league": "ATP"
-    },
-    {
-      "rank": 229,
-      "name": "Daniel Rincon",
-      "country": "ESP",
-      "countryName": "spain",
-      "points": 248,
-      "movement": null,
-      "playerKey": "rincon-d1dab",
-      "playerId": "rincon-d1dab",
-      "league": "ATP"
-    },
-    {
-      "rank": 230,
+      "rank": 233,
       "name": "Alex Bolt",
       "country": "AUS",
       "countryName": "australia",
@@ -2536,7 +2569,7 @@
       "league": "ATP"
     },
     {
-      "rank": 231,
+      "rank": 234,
       "name": "Omar Jasika",
       "country": "AUS",
       "countryName": "australia",
@@ -2547,7 +2580,7 @@
       "league": "ATP"
     },
     {
-      "rank": 232,
+      "rank": 235,
       "name": "Francesco Maestrelli",
       "country": "ITA",
       "countryName": "italy",
@@ -2558,7 +2591,7 @@
       "league": "ATP"
     },
     {
-      "rank": 233,
+      "rank": 236,
       "name": "Jay Friend",
       "country": "JPN",
       "countryName": "japan",
@@ -2569,7 +2602,18 @@
       "league": "ATP"
     },
     {
-      "rank": 234,
+      "rank": 237,
+      "name": "Thomas Faurel",
+      "country": "FRA",
+      "countryName": "france",
+      "points": 243,
+      "movement": null,
+      "playerKey": "faurel-53b9f",
+      "playerId": "faurel-53b9f",
+      "league": "ATP"
+    },
+    {
+      "rank": 238,
       "name": "Juncheng Shang",
       "country": "CHN",
       "countryName": "china",
@@ -2580,18 +2624,7 @@
       "league": "ATP"
     },
     {
-      "rank": 235,
-      "name": "Felipe Meligeni Rodrigues Alves",
-      "country": "BRA",
-      "countryName": "brazil",
-      "points": 242,
-      "movement": null,
-      "playerKey": "meligeni-rodrigues-alves",
-      "playerId": "meligeni-rodrigues-alves",
-      "league": "ATP"
-    },
-    {
-      "rank": 236,
+      "rank": 239,
       "name": "Luca Nardi",
       "country": "ITA",
       "countryName": "italy",
@@ -2602,7 +2635,7 @@
       "league": "ATP"
     },
     {
-      "rank": 237,
+      "rank": 240,
       "name": "Hans Rehberg Max",
       "country": "GER",
       "countryName": "germany",
@@ -2613,7 +2646,7 @@
       "league": "ATP"
     },
     {
-      "rank": 238,
+      "rank": 241,
       "name": "Alejandro Moro Canas",
       "country": "ESP",
       "countryName": "spain",
@@ -2624,7 +2657,7 @@
       "league": "ATP"
     },
     {
-      "rank": 239,
+      "rank": 242,
       "name": "Harry Wendelken",
       "country": "GBR",
       "countryName": "great britain",
@@ -2635,18 +2668,7 @@
       "league": "ATP"
     },
     {
-      "rank": 240,
-      "name": "Philip Henning",
-      "country": "RSA",
-      "countryName": "rsa",
-      "points": 239,
-      "movement": null,
-      "playerKey": "henning-421d6",
-      "playerId": "henning-421d6",
-      "league": "ATP"
-    },
-    {
-      "rank": 241,
+      "rank": 243,
       "name": "Pierre-Hugues Herbert",
       "country": "FRA",
       "countryName": "france",
@@ -2657,7 +2679,7 @@
       "league": "ATP"
     },
     {
-      "rank": 242,
+      "rank": 244,
       "name": "Yosuke Watanuki",
       "country": "JPN",
       "countryName": "japan",
@@ -2668,7 +2690,7 @@
       "league": "ATP"
     },
     {
-      "rank": 243,
+      "rank": 245,
       "name": "Michele Ribecai",
       "country": "ITA",
       "countryName": "italy",
@@ -2679,7 +2701,7 @@
       "league": "ATP"
     },
     {
-      "rank": 244,
+      "rank": 246,
       "name": "Maks Kasnikowski",
       "country": "POL",
       "countryName": "poland",
@@ -2690,7 +2712,7 @@
       "league": "ATP"
     },
     {
-      "rank": 245,
+      "rank": 247,
       "name": "Pablo Varillas Juan",
       "country": "PER",
       "countryName": "peru",
@@ -2701,7 +2723,18 @@
       "league": "ATP"
     },
     {
-      "rank": 246,
+      "rank": 248,
+      "name": "Max Houkes",
+      "country": "NED",
+      "countryName": "netherlands",
+      "points": 235,
+      "movement": null,
+      "playerKey": "houkes",
+      "playerId": "houkes",
+      "league": "ATP"
+    },
+    {
+      "rank": 249,
       "name": "Roberto Bautista-Agut",
       "country": "ESP",
       "countryName": "spain",
@@ -2712,7 +2745,7 @@
       "league": "ATP"
     },
     {
-      "rank": 247,
+      "rank": 250,
       "name": "Patrick Kypson",
       "country": "USA",
       "countryName": "usa",
@@ -2723,7 +2756,18 @@
       "league": "ATP"
     },
     {
-      "rank": 248,
+      "rank": 251,
+      "name": "Matias Soto",
+      "country": "CHI",
+      "countryName": "chile",
+      "points": 232,
+      "movement": null,
+      "playerKey": "soto-fec8d",
+      "playerId": "soto-fec8d",
+      "league": "ATP"
+    },
+    {
+      "rank": 252,
       "name": "Luka Mikrut",
       "country": "CRO",
       "countryName": "croatia",
@@ -2734,7 +2778,7 @@
       "league": "ATP"
     },
     {
-      "rank": 249,
+      "rank": 253,
       "name": "Felix Gill",
       "country": "GBR",
       "countryName": "great britain",
@@ -2745,7 +2789,18 @@
       "league": "ATP"
     },
     {
-      "rank": 250,
+      "rank": 254,
+      "name": "Mees Rottgering",
+      "country": "NED",
+      "countryName": "netherlands",
+      "points": 229,
+      "movement": null,
+      "playerKey": "rottgering",
+      "playerId": "rottgering",
+      "league": "ATP"
+    },
+    {
+      "rank": 255,
       "name": "Hsin Tseng Chun",
       "country": "CHI",
       "countryName": "chinese taipei",
@@ -2756,7 +2811,7 @@
       "league": "ATP"
     },
     {
-      "rank": 251,
+      "rank": 256,
       "name": "Leandro Riedi",
       "country": "SUI",
       "countryName": "switzerland",
@@ -2767,7 +2822,7 @@
       "league": "ATP"
     },
     {
-      "rank": 252,
+      "rank": 257,
       "name": "Filippo Romano",
       "country": "ITA",
       "countryName": "italy",
@@ -2778,7 +2833,18 @@
       "league": "ATP"
     },
     {
-      "rank": 253,
+      "rank": 258,
+      "name": "Agustin Gomez Federico",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 225,
+      "movement": null,
+      "playerKey": "gomez-e101b",
+      "playerId": "gomez-e101b",
+      "league": "ATP"
+    },
+    {
+      "rank": 259,
       "name": "Vitaliy Sachko",
       "country": "UKR",
       "countryName": "ukraine",
@@ -2789,7 +2855,7 @@
       "league": "ATP"
     },
     {
-      "rank": 254,
+      "rank": 260,
       "name": "Sumit Nagal",
       "country": "IND",
       "countryName": "india",
@@ -2800,7 +2866,7 @@
       "league": "ATP"
     },
     {
-      "rank": 255,
+      "rank": 261,
       "name": "Cristian Garin",
       "country": "CHI",
       "countryName": "chile",
@@ -2811,7 +2877,7 @@
       "league": "ATP"
     },
     {
-      "rank": 256,
+      "rank": 262,
       "name": "Eliot Spizzirri",
       "country": "USA",
       "countryName": "usa",
@@ -2822,7 +2888,7 @@
       "league": "ATP"
     },
     {
-      "rank": 257,
+      "rank": 263,
       "name": "Rodrigo Pacheco Mendez",
       "country": "MEX",
       "countryName": "mexico",
@@ -2833,7 +2899,7 @@
       "league": "ATP"
     },
     {
-      "rank": 258,
+      "rank": 264,
       "name": "Abedallah Shelbayh",
       "country": "JOR",
       "countryName": "jordan",
@@ -2844,18 +2910,7 @@
       "league": "ATP"
     },
     {
-      "rank": 259,
-      "name": "Matias Soto",
-      "country": "CHI",
-      "countryName": "chile",
-      "points": 220,
-      "movement": null,
-      "playerKey": "soto-fec8d",
-      "playerId": "soto-fec8d",
-      "league": "ATP"
-    },
-    {
-      "rank": 260,
+      "rank": 265,
       "name": "Sebastian Gorzny",
       "country": "USA",
       "countryName": "usa",
@@ -2866,7 +2921,7 @@
       "league": "ATP"
     },
     {
-      "rank": 261,
+      "rank": 266,
       "name": "Dominic Stricker",
       "country": "SUI",
       "countryName": "switzerland",
@@ -2877,7 +2932,7 @@
       "league": "ATP"
     },
     {
-      "rank": 262,
+      "rank": 267,
       "name": "Hsiou Hsu Yu",
       "country": "CHI",
       "countryName": "chinese taipei",
@@ -2888,7 +2943,7 @@
       "league": "ATP"
     },
     {
-      "rank": 263,
+      "rank": 268,
       "name": "Gianluca Cadenasso",
       "country": "ITA",
       "countryName": "italy",
@@ -2899,7 +2954,7 @@
       "league": "ATP"
     },
     {
-      "rank": 264,
+      "rank": 269,
       "name": "Calvin Hemery",
       "country": "FRA",
       "countryName": "france",
@@ -2910,7 +2965,7 @@
       "league": "ATP"
     },
     {
-      "rank": 265,
+      "rank": 270,
       "name": "Mackenzie McDonald",
       "country": "USA",
       "countryName": "usa",
@@ -2921,7 +2976,7 @@
       "league": "ATP"
     },
     {
-      "rank": 266,
+      "rank": 271,
       "name": "Yi Zhou",
       "country": "CHN",
       "countryName": "china",
@@ -2932,7 +2987,7 @@
       "league": "ATP"
     },
     {
-      "rank": 267,
+      "rank": 272,
       "name": "Roberto Carballes Baena",
       "country": "ESP",
       "countryName": "spain",
@@ -2943,18 +2998,7 @@
       "league": "ATP"
     },
     {
-      "rank": 268,
-      "name": "Buvaysar Gadamauri",
-      "country": "BEL",
-      "countryName": "belgium",
-      "points": 210,
-      "movement": null,
-      "playerKey": "gadamauri-10965",
-      "playerId": "gadamauri-10965",
-      "league": "ATP"
-    },
-    {
-      "rank": 269,
+      "rank": 273,
       "name": "(2001) Cretu Cezar",
       "country": "ROU",
       "countryName": "romania",
@@ -2965,29 +3009,7 @@
       "league": "ATP"
     },
     {
-      "rank": 270,
-      "name": "Stefan Kozlov",
-      "country": "USA",
-      "countryName": "usa",
-      "points": 210,
-      "movement": null,
-      "playerKey": "kozlov",
-      "playerId": "kozlov",
-      "league": "ATP"
-    },
-    {
-      "rank": 271,
-      "name": "Valerio Aboian",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 210,
-      "movement": null,
-      "playerKey": "aboian-f7ddc",
-      "playerId": "aboian-f7ddc",
-      "league": "ATP"
-    },
-    {
-      "rank": 272,
+      "rank": 274,
       "name": "Petr Bar Biryukov",
       "country": "RUS",
       "countryName": "russia",
@@ -2998,18 +3020,7 @@
       "league": "ATP"
     },
     {
-      "rank": 273,
-      "name": "Thomas Faurel",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 208,
-      "movement": null,
-      "playerKey": "faurel-53b9f",
-      "playerId": "faurel-53b9f",
-      "league": "ATP"
-    },
-    {
-      "rank": 274,
+      "rank": 275,
       "name": "Bautista Torres Juan",
       "country": "ARG",
       "countryName": "argentina",
@@ -3020,7 +3031,7 @@
       "league": "ATP"
     },
     {
-      "rank": 275,
+      "rank": 276,
       "name": "Oriol Roca Batalla",
       "country": "ESP",
       "countryName": "spain",
@@ -3031,7 +3042,7 @@
       "league": "ATP"
     },
     {
-      "rank": 276,
+      "rank": 277,
       "name": "Alexander Ritschard",
       "country": "SUI",
       "countryName": "switzerland",
@@ -3039,17 +3050,6 @@
       "movement": null,
       "playerKey": "ritschard",
       "playerId": "ritschard",
-      "league": "ATP"
-    },
-    {
-      "rank": 277,
-      "name": "Andrej Nedic",
-      "country": "BOS",
-      "countryName": "bosnia and herzeg",
-      "points": 204,
-      "movement": null,
-      "playerKey": "nedic",
-      "playerId": "nedic",
       "league": "ATP"
     },
     {
@@ -3109,17 +3109,6 @@
     },
     {
       "rank": 283,
-      "name": "Charles Broom",
-      "country": "GBR",
-      "countryName": "great britain",
-      "points": 197,
-      "movement": null,
-      "playerKey": "broom-cb719",
-      "playerId": "broom-cb719",
-      "league": "ATP"
-    },
-    {
-      "rank": 284,
       "name": "Hayato Matsuoka",
       "country": "JPN",
       "countryName": "japan",
@@ -3130,7 +3119,7 @@
       "league": "ATP"
     },
     {
-      "rank": 285,
+      "rank": 284,
       "name": "Daniel Milavsky",
       "country": "USA",
       "countryName": "usa",
@@ -3141,7 +3130,7 @@
       "league": "ATP"
     },
     {
-      "rank": 286,
+      "rank": 285,
       "name": "Petr Nesterov",
       "country": "BUL",
       "countryName": "bulgaria",
@@ -3152,7 +3141,7 @@
       "league": "ATP"
     },
     {
-      "rank": 287,
+      "rank": 286,
       "name": "Fajing Sun",
       "country": "CHN",
       "countryName": "china",
@@ -3160,6 +3149,17 @@
       "movement": null,
       "playerKey": "sun-2f389",
       "playerId": "sun-2f389",
+      "league": "ATP"
+    },
+    {
+      "rank": 287,
+      "name": "Igor Marcondes",
+      "country": "BRA",
+      "countryName": "brazil",
+      "points": 195,
+      "movement": null,
+      "playerKey": "marcondes",
+      "playerId": "marcondes",
       "league": "ATP"
     },
     {
@@ -3175,6 +3175,17 @@
     },
     {
       "rank": 289,
+      "name": "Charles Broom",
+      "country": "GBR",
+      "countryName": "great britain",
+      "points": 192,
+      "movement": null,
+      "playerKey": "broom-cb719",
+      "playerId": "broom-cb719",
+      "league": "ATP"
+    },
+    {
+      "rank": 290,
       "name": "Mihai Papoe Radu",
       "country": "ROU",
       "countryName": "romania",
@@ -3185,7 +3196,7 @@
       "league": "ATP"
     },
     {
-      "rank": 290,
+      "rank": 291,
       "name": "Masamichi Imamura",
       "country": "JPN",
       "countryName": "japan",
@@ -3196,18 +3207,29 @@
       "league": "ATP"
     },
     {
-      "rank": 291,
-      "name": "Joaquin Aguilar Cardozo",
-      "country": "URU",
-      "countryName": "uruguay",
+      "rank": 292,
+      "name": "Svyatoslav Gulin",
+      "country": "RUS",
+      "countryName": "russia",
       "points": 186,
       "movement": null,
-      "playerKey": "aguilar-cardozo",
-      "playerId": "aguilar-cardozo",
+      "playerKey": "gulin-1ef00",
+      "playerId": "gulin-1ef00",
       "league": "ATP"
     },
     {
-      "rank": 292,
+      "rank": 293,
+      "name": "Nicolas Kicker",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 186,
+      "movement": null,
+      "playerKey": "kicker",
+      "playerId": "kicker",
+      "league": "ATP"
+    },
+    {
+      "rank": 294,
       "name": "Nick Hardt",
       "country": "DOM",
       "countryName": "dominican rep",
@@ -3218,7 +3240,18 @@
       "league": "ATP"
     },
     {
-      "rank": 293,
+      "rank": 295,
+      "name": "Buvaysar Gadamauri",
+      "country": "BEL",
+      "countryName": "belgium",
+      "points": 185,
+      "movement": null,
+      "playerKey": "gadamauri-10965",
+      "playerId": "gadamauri-10965",
+      "league": "ATP"
+    },
+    {
+      "rank": 296,
       "name": "Yanki Erel",
       "country": "TUR",
       "countryName": "turkey",
@@ -3229,7 +3262,7 @@
       "league": "ATP"
     },
     {
-      "rank": 294,
+      "rank": 297,
       "name": "Timo Legout",
       "country": "FRA",
       "countryName": "france",
@@ -3240,29 +3273,7 @@
       "league": "ATP"
     },
     {
-      "rank": 295,
-      "name": "Igor Marcondes",
-      "country": "BRA",
-      "countryName": "brazil",
-      "points": 183,
-      "movement": null,
-      "playerKey": "marcondes",
-      "playerId": "marcondes",
-      "league": "ATP"
-    },
-    {
-      "rank": 296,
-      "name": "Patrick Schoen",
-      "country": "SUI",
-      "countryName": "switzerland",
-      "points": 182,
-      "movement": null,
-      "playerKey": "schoen-d4727",
-      "playerId": "schoen-d4727",
-      "league": "ATP"
-    },
-    {
-      "rank": 297,
+      "rank": 298,
       "name": "Stefan Dostanic",
       "country": "USA",
       "countryName": "usa",
@@ -3273,7 +3284,29 @@
       "league": "ATP"
     },
     {
-      "rank": 298,
+      "rank": 299,
+      "name": "Patrick Schoen",
+      "country": "SUI",
+      "countryName": "switzerland",
+      "points": 181,
+      "movement": null,
+      "playerKey": "schoen-d4727",
+      "playerId": "schoen-d4727",
+      "league": "ATP"
+    },
+    {
+      "rank": 300,
+      "name": "Andrej Nedic",
+      "country": "BOS",
+      "countryName": "bosnia and herzeg",
+      "points": 180,
+      "movement": null,
+      "playerKey": "nedic",
+      "playerId": "nedic",
+      "league": "ATP"
+    },
+    {
+      "rank": 301,
       "name": "Martin Krumich",
       "country": "CZE",
       "countryName": "czech republic",
@@ -3284,18 +3317,7 @@
       "league": "ATP"
     },
     {
-      "rank": 299,
-      "name": "Mees Rottgering",
-      "country": "NED",
-      "countryName": "netherlands",
-      "points": 179,
-      "movement": null,
-      "playerKey": "rottgering",
-      "playerId": "rottgering",
-      "league": "ATP"
-    },
-    {
-      "rank": 300,
+      "rank": 302,
       "name": "Dali Blanch",
       "country": "USA",
       "countryName": "usa",
@@ -3306,7 +3328,40 @@
       "league": "ATP"
     },
     {
-      "rank": 301,
+      "rank": 303,
+      "name": "Alejo Sanchez Quilez",
+      "country": "ESP",
+      "countryName": "spain",
+      "points": 179,
+      "movement": null,
+      "playerKey": "sanchez-quilez",
+      "playerId": "sanchez-quilez",
+      "league": "ATP"
+    },
+    {
+      "rank": 304,
+      "name": "Joaquin Aguilar Cardozo",
+      "country": "URU",
+      "countryName": "uruguay",
+      "points": 178,
+      "movement": null,
+      "playerKey": "aguilar-cardozo",
+      "playerId": "aguilar-cardozo",
+      "league": "ATP"
+    },
+    {
+      "rank": 305,
+      "name": "Lui Maxted",
+      "country": "GBR",
+      "countryName": "great britain",
+      "points": 178,
+      "movement": null,
+      "playerKey": "maxted",
+      "playerId": "maxted",
+      "league": "ATP"
+    },
+    {
+      "rank": 306,
       "name": "Enrico Dalla Valle",
       "country": "ITA",
       "countryName": "italy",
@@ -3317,7 +3372,29 @@
       "league": "ATP"
     },
     {
-      "rank": 302,
+      "rank": 307,
+      "name": "Alberto Caniato Carlo",
+      "country": "ITA",
+      "countryName": "italy",
+      "points": 177,
+      "movement": null,
+      "playerKey": "caniato",
+      "playerId": "caniato",
+      "league": "ATP"
+    },
+    {
+      "rank": 308,
+      "name": "Maria Zarate Carlos",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 177,
+      "movement": null,
+      "playerKey": "zarate-fab15",
+      "playerId": "zarate-fab15",
+      "league": "ATP"
+    },
+    {
+      "rank": 309,
       "name": "Lorenzo Giustino",
       "country": "ITA",
       "countryName": "italy",
@@ -3328,18 +3405,18 @@
       "league": "ATP"
     },
     {
-      "rank": 303,
-      "name": "Florian Broska",
-      "country": "GER",
-      "countryName": "germany",
-      "points": 175,
+      "rank": 310,
+      "name": "Gonzalo Villanueva",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 176,
       "movement": null,
-      "playerKey": "broska",
-      "playerId": "broska",
+      "playerKey": "villanueva-55ff0",
+      "playerId": "villanueva-55ff0",
       "league": "ATP"
     },
     {
-      "rank": 304,
+      "rank": 311,
       "name": "Georgii Kravchenko",
       "country": "UKR",
       "countryName": "ukraine",
@@ -3350,7 +3427,7 @@
       "league": "ATP"
     },
     {
-      "rank": 305,
+      "rank": 312,
       "name": "Stefano Napolitano",
       "country": "ITA",
       "countryName": "italy",
@@ -3361,7 +3438,7 @@
       "league": "ATP"
     },
     {
-      "rank": 306,
+      "rank": 313,
       "name": "Alastair Gray",
       "country": "GBR",
       "countryName": "great britain",
@@ -3372,29 +3449,7 @@
       "league": "ATP"
     },
     {
-      "rank": 307,
-      "name": "Alberto Caniato Carlo",
-      "country": "ITA",
-      "countryName": "italy",
-      "points": 174,
-      "movement": null,
-      "playerKey": "caniato",
-      "playerId": "caniato",
-      "league": "ATP"
-    },
-    {
-      "rank": 308,
-      "name": "Alejo Sanchez Quilez",
-      "country": "ESP",
-      "countryName": "spain",
-      "points": 174,
-      "movement": null,
-      "playerKey": "sanchez-quilez",
-      "playerId": "sanchez-quilez",
-      "league": "ATP"
-    },
-    {
-      "rank": 309,
+      "rank": 314,
       "name": "Pedro Boscardin Dias",
       "country": "BRA",
       "countryName": "brazil",
@@ -3405,7 +3460,7 @@
       "league": "ATP"
     },
     {
-      "rank": 310,
+      "rank": 315,
       "name": "Cristian Jianu Filip",
       "country": "ROU",
       "countryName": "romania",
@@ -3416,7 +3471,7 @@
       "league": "ATP"
     },
     {
-      "rank": 311,
+      "rank": 316,
       "name": "Guy Den Ouden",
       "country": "NED",
       "countryName": "netherlands",
@@ -3427,7 +3482,7 @@
       "league": "ATP"
     },
     {
-      "rank": 312,
+      "rank": 317,
       "name": "Henri Squire",
       "country": "GER",
       "countryName": "germany",
@@ -3438,7 +3493,7 @@
       "league": "ATP"
     },
     {
-      "rank": 313,
+      "rank": 318,
       "name": "Lucas Poullain",
       "country": "FRA",
       "countryName": "france",
@@ -3449,7 +3504,7 @@
       "league": "ATP"
     },
     {
-      "rank": 314,
+      "rank": 319,
       "name": "Marc-Andrea Huesler",
       "country": "SUI",
       "countryName": "switzerland",
@@ -3460,7 +3515,7 @@
       "league": "ATP"
     },
     {
-      "rank": 315,
+      "rank": 320,
       "name": "Sean Cuenin",
       "country": "FRA",
       "countryName": "france",
@@ -3471,7 +3526,7 @@
       "league": "ATP"
     },
     {
-      "rank": 316,
+      "rank": 321,
       "name": "Holger Rune",
       "country": "DEN",
       "countryName": "denmark",
@@ -3482,18 +3537,29 @@
       "league": "ATP"
     },
     {
-      "rank": 317,
+      "rank": 322,
+      "name": "Giles Hussey",
+      "country": "GBR",
+      "countryName": "great britain",
+      "points": 170,
+      "movement": null,
+      "playerKey": "hussey-d2863",
+      "playerId": "hussey-d2863",
+      "league": "ATP"
+    },
+    {
+      "rank": 323,
       "name": "Francesco Forti",
       "country": "ITA",
       "countryName": "italy",
-      "points": 169,
+      "points": 168,
       "movement": null,
       "playerKey": "forti-f61d4",
       "playerId": "forti-f61d4",
       "league": "ATP"
     },
     {
-      "rank": 318,
+      "rank": 324,
       "name": "Elias Ymer",
       "country": "SWE",
       "countryName": "sweden",
@@ -3504,7 +3570,7 @@
       "league": "ATP"
     },
     {
-      "rank": 319,
+      "rank": 325,
       "name": "Ugo Blanchet",
       "country": "FRA",
       "countryName": "france",
@@ -3515,7 +3581,7 @@
       "league": "ATP"
     },
     {
-      "rank": 320,
+      "rank": 326,
       "name": "Federico Bondioli",
       "country": "ITA",
       "countryName": "italy",
@@ -3526,18 +3592,7 @@
       "league": "ATP"
     },
     {
-      "rank": 321,
-      "name": "Giles Hussey",
-      "country": "GBR",
-      "countryName": "great britain",
-      "points": 166,
-      "movement": null,
-      "playerKey": "hussey-d2863",
-      "playerId": "hussey-d2863",
-      "league": "ATP"
-    },
-    {
-      "rank": 322,
+      "rank": 327,
       "name": "Philip Sekulic",
       "country": "AUS",
       "countryName": "australia",
@@ -3548,18 +3603,7 @@
       "league": "ATP"
     },
     {
-      "rank": 323,
-      "name": "Florent Bax",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 166,
-      "movement": null,
-      "playerKey": "bax-6f3c7",
-      "playerId": "bax-6f3c7",
-      "league": "ATP"
-    },
-    {
-      "rank": 324,
+      "rank": 328,
       "name": "Daniel Michalski",
       "country": "POL",
       "countryName": "poland",
@@ -3570,7 +3614,7 @@
       "league": "ATP"
     },
     {
-      "rank": 325,
+      "rank": 329,
       "name": "James McCabe",
       "country": "AUS",
       "countryName": "australia",
@@ -3581,7 +3625,7 @@
       "league": "ATP"
     },
     {
-      "rank": 326,
+      "rank": 330,
       "name": "Anton Matusevich",
       "country": "GBR",
       "countryName": "great britain",
@@ -3592,7 +3636,7 @@
       "league": "ATP"
     },
     {
-      "rank": 327,
+      "rank": 331,
       "name": "Sandro Kopp",
       "country": "AUT",
       "countryName": "austria",
@@ -3603,7 +3647,7 @@
       "league": "ATP"
     },
     {
-      "rank": 328,
+      "rank": 332,
       "name": "Cruz Hewitt",
       "country": "AUS",
       "countryName": "australia",
@@ -3614,7 +3658,18 @@
       "league": "ATP"
     },
     {
-      "rank": 329,
+      "rank": 333,
+      "name": "Florent Bax",
+      "country": "FRA",
+      "countryName": "france",
+      "points": 161,
+      "movement": null,
+      "playerKey": "bax-6f3c7",
+      "playerId": "bax-6f3c7",
+      "league": "ATP"
+    },
+    {
+      "rank": 334,
       "name": "Samuele Pieri",
       "country": "ITA",
       "countryName": "italy",
@@ -3625,7 +3680,7 @@
       "league": "ATP"
     },
     {
-      "rank": 330,
+      "rank": 335,
       "name": "Jay Clarke",
       "country": "GBR",
       "countryName": "great britain",
@@ -3636,7 +3691,7 @@
       "league": "ATP"
     },
     {
-      "rank": 331,
+      "rank": 336,
       "name": "Laurent Lokoli",
       "country": "FRA",
       "countryName": "france",
@@ -3647,29 +3702,7 @@
       "league": "ATP"
     },
     {
-      "rank": 332,
-      "name": "Maria Zarate Carlos",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 158,
-      "movement": null,
-      "playerKey": "zarate-fab15",
-      "playerId": "zarate-fab15",
-      "league": "ATP"
-    },
-    {
-      "rank": 333,
-      "name": "Gonzalo Villanueva",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 158,
-      "movement": null,
-      "playerKey": "villanueva-55ff0",
-      "playerId": "villanueva-55ff0",
-      "league": "ATP"
-    },
-    {
-      "rank": 334,
+      "rank": 337,
       "name": "Pavel Lagutin",
       "country": "RUS",
       "countryName": "russia",
@@ -3680,7 +3713,18 @@
       "league": "ATP"
     },
     {
-      "rank": 335,
+      "rank": 338,
+      "name": "William Donald Matthew",
+      "country": "CZE",
+      "countryName": "czech republic",
+      "points": 157,
+      "movement": null,
+      "playerKey": "donald-1f277",
+      "playerId": "donald-1f277",
+      "league": "ATP"
+    },
+    {
+      "rank": 339,
       "name": "Andres Martin",
       "country": "USA",
       "countryName": "usa",
@@ -3691,7 +3735,7 @@
       "league": "ATP"
     },
     {
-      "rank": 336,
+      "rank": 340,
       "name": "Tiago Pereira",
       "country": "POR",
       "countryName": "portugal",
@@ -3702,18 +3746,18 @@
       "league": "ATP"
     },
     {
-      "rank": 337,
-      "name": "William Donald Matthew",
-      "country": "CZE",
-      "countryName": "czech republic",
+      "rank": 341,
+      "name": "Emanuel Ambrogi Luciano",
+      "country": "ARG",
+      "countryName": "argentina",
       "points": 155,
       "movement": null,
-      "playerKey": "donald-1f277",
-      "playerId": "donald-1f277",
+      "playerKey": "ambrogi",
+      "playerId": "ambrogi",
       "league": "ATP"
     },
     {
-      "rank": 338,
+      "rank": 342,
       "name": "Max Schoenhaus",
       "country": "GER",
       "countryName": "germany",
@@ -3724,7 +3768,7 @@
       "league": "ATP"
     },
     {
-      "rank": 339,
+      "rank": 343,
       "name": "Christian Langmo",
       "country": "USA",
       "countryName": "usa",
@@ -3735,18 +3779,18 @@
       "league": "ATP"
     },
     {
-      "rank": 340,
-      "name": "Juan Estevez",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 155,
+      "rank": 344,
+      "name": "Sebastian Sorger",
+      "country": "AUT",
+      "countryName": "austria",
+      "points": 154,
       "movement": null,
-      "playerKey": "estevez-4ab72",
-      "playerId": "estevez-4ab72",
+      "playerKey": "sorger",
+      "playerId": "sorger",
       "league": "ATP"
     },
     {
-      "rank": 341,
+      "rank": 345,
       "name": "Kasidit Samrej",
       "country": "THA",
       "countryName": "thailand",
@@ -3757,7 +3801,7 @@
       "league": "ATP"
     },
     {
-      "rank": 342,
+      "rank": 346,
       "name": "Oliver Crawford",
       "country": "GBR",
       "countryName": "great britain",
@@ -3768,7 +3812,7 @@
       "league": "ATP"
     },
     {
-      "rank": 343,
+      "rank": 347,
       "name": "Elahi Galan Daniel",
       "country": "COL",
       "countryName": "colombia",
@@ -3779,7 +3823,7 @@
       "league": "ATP"
     },
     {
-      "rank": 344,
+      "rank": 348,
       "name": "Alibek Kachmazov",
       "country": "RUS",
       "countryName": "russia",
@@ -3790,7 +3834,7 @@
       "league": "ATP"
     },
     {
-      "rank": 345,
+      "rank": 349,
       "name": "Emil Overbeck Carl",
       "country": "DEN",
       "countryName": "denmark",
@@ -3801,7 +3845,7 @@
       "league": "ATP"
     },
     {
-      "rank": 346,
+      "rank": 350,
       "name": "Ferreira Silva Frederico",
       "country": "POR",
       "countryName": "portugal",
@@ -3812,18 +3856,7 @@
       "league": "ATP"
     },
     {
-      "rank": 347,
-      "name": "Emanuel Ambrogi Luciano",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 151,
-      "movement": null,
-      "playerKey": "ambrogi",
-      "playerId": "ambrogi",
-      "league": "ATP"
-    },
-    {
-      "rank": 348,
+      "rank": 351,
       "name": "Moez Echargui",
       "country": "TUN",
       "countryName": "tunisia",
@@ -3834,18 +3867,7 @@
       "league": "ATP"
     },
     {
-      "rank": 349,
-      "name": "Agustin Gomez Federico",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 150,
-      "movement": null,
-      "playerKey": "gomez-e101b",
-      "playerId": "gomez-e101b",
-      "league": "ATP"
-    },
-    {
-      "rank": 350,
+      "rank": 352,
       "name": "Daniel Masur",
       "country": "GER",
       "countryName": "germany",
@@ -3856,29 +3878,29 @@
       "league": "ATP"
     },
     {
-      "rank": 351,
-      "name": "Robert Strombachs",
-      "country": "LAT",
-      "countryName": "latvia",
+      "rank": 353,
+      "name": "Florian Broska",
+      "country": "GER",
+      "countryName": "germany",
       "points": 150,
       "movement": null,
-      "playerKey": "strombachs",
-      "playerId": "strombachs",
+      "playerKey": "broska",
+      "playerId": "broska",
       "league": "ATP"
     },
     {
-      "rank": 352,
-      "name": "Sebastian Sorger",
-      "country": "AUT",
-      "countryName": "austria",
-      "points": 149,
+      "rank": 354,
+      "name": "Karan Singh",
+      "country": "IND",
+      "countryName": "india",
+      "points": 150,
       "movement": null,
-      "playerKey": "sorger",
-      "playerId": "sorger",
+      "playerKey": "singh-e3612",
+      "playerId": "singh-e3612",
       "league": "ATP"
     },
     {
-      "rank": 353,
+      "rank": 355,
       "name": "Yuta Shimizu",
       "country": "JPN",
       "countryName": "japan",
@@ -3889,7 +3911,7 @@
       "league": "ATP"
     },
     {
-      "rank": 354,
+      "rank": 356,
       "name": "Jake Delaney",
       "country": "AUS",
       "countryName": "australia",
@@ -3900,7 +3922,18 @@
       "league": "ATP"
     },
     {
-      "rank": 355,
+      "rank": 357,
+      "name": "Franco Agamenone",
+      "country": "ITA",
+      "countryName": "italy",
+      "points": 148,
+      "movement": null,
+      "playerKey": "agamenone",
+      "playerId": "agamenone",
+      "league": "ATP"
+    },
+    {
+      "rank": 358,
       "name": "Raphael Perot",
       "country": "FRA",
       "countryName": "france",
@@ -3911,7 +3944,7 @@
       "league": "ATP"
     },
     {
-      "rank": 356,
+      "rank": 359,
       "name": "Eliakim Coulibaly",
       "country": "IVO",
       "countryName": "ivory coast",
@@ -3922,7 +3955,7 @@
       "league": "ATP"
     },
     {
-      "rank": 357,
+      "rank": 360,
       "name": "Murphy Cassone",
       "country": "USA",
       "countryName": "usa",
@@ -3933,7 +3966,7 @@
       "league": "ATP"
     },
     {
-      "rank": 358,
+      "rank": 361,
       "name": "Duje Ajdukovic",
       "country": "CRO",
       "countryName": "croatia",
@@ -3944,7 +3977,7 @@
       "league": "ATP"
     },
     {
-      "rank": 359,
+      "rank": 362,
       "name": "Carlos Alvarez Valdes Luis",
       "country": "MEX",
       "countryName": "mexico",
@@ -3955,7 +3988,7 @@
       "league": "ATP"
     },
     {
-      "rank": 360,
+      "rank": 363,
       "name": "Mert Alkaya",
       "country": "TUR",
       "countryName": "turkey",
@@ -3966,7 +3999,7 @@
       "league": "ATP"
     },
     {
-      "rank": 361,
+      "rank": 364,
       "name": "Akira Santillan",
       "country": "AUS",
       "countryName": "australia",
@@ -3977,7 +4010,7 @@
       "league": "ATP"
     },
     {
-      "rank": 362,
+      "rank": 365,
       "name": "Massimo Giunta",
       "country": "ITA",
       "countryName": "italy",
@@ -3985,39 +4018,6 @@
       "movement": null,
       "playerKey": "giunta-87d40",
       "playerId": "giunta-87d40",
-      "league": "ATP"
-    },
-    {
-      "rank": 363,
-      "name": "Yaroslav Demin",
-      "country": "RUS",
-      "countryName": "russia",
-      "points": 143,
-      "movement": null,
-      "playerKey": "demin",
-      "playerId": "demin",
-      "league": "ATP"
-    },
-    {
-      "rank": 364,
-      "name": "Nicolas Kicker",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 142,
-      "movement": null,
-      "playerKey": "kicker",
-      "playerId": "kicker",
-      "league": "ATP"
-    },
-    {
-      "rank": 365,
-      "name": "Arthur Nagel",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 142,
-      "movement": null,
-      "playerKey": "nagel-eaef3",
-      "playerId": "nagel-eaef3",
       "league": "ATP"
     },
     {
@@ -4033,17 +4033,39 @@
     },
     {
       "rank": 367,
-      "name": "Andrey Chepelev",
+      "name": "Yaroslav Demin",
       "country": "RUS",
       "countryName": "russia",
-      "points": 142,
+      "points": 141,
       "movement": null,
-      "playerKey": "chepelev-1d3cb",
-      "playerId": "chepelev-1d3cb",
+      "playerKey": "demin",
+      "playerId": "demin",
       "league": "ATP"
     },
     {
       "rank": 368,
+      "name": "Sergey Fomin",
+      "country": "UZB",
+      "countryName": "uzbekistan",
+      "points": 141,
+      "movement": null,
+      "playerKey": "fomin",
+      "playerId": "fomin",
+      "league": "ATP"
+    },
+    {
+      "rank": 369,
+      "name": "Juan Estevez",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 141,
+      "movement": null,
+      "playerKey": "estevez-4ab72",
+      "playerId": "estevez-4ab72",
+      "league": "ATP"
+    },
+    {
+      "rank": 370,
       "name": "Aziz Dougaz",
       "country": "TUN",
       "countryName": "tunisia",
@@ -4054,7 +4076,7 @@
       "league": "ATP"
     },
     {
-      "rank": 369,
+      "rank": 371,
       "name": "Paul Jubb",
       "country": "GBR",
       "countryName": "great britain",
@@ -4065,18 +4087,18 @@
       "league": "ATP"
     },
     {
-      "rank": 370,
-      "name": "Svyatoslav Gulin",
-      "country": "RUS",
-      "countryName": "russia",
+      "rank": 372,
+      "name": "Arthur Nagel",
+      "country": "FRA",
+      "countryName": "france",
       "points": 139,
       "movement": null,
-      "playerKey": "gulin-1ef00",
-      "playerId": "gulin-1ef00",
+      "playerKey": "nagel-eaef3",
+      "playerId": "nagel-eaef3",
       "league": "ATP"
     },
     {
-      "rank": 371,
+      "rank": 373,
       "name": "Dimitar Kuzmanov",
       "country": "BUL",
       "countryName": "bulgaria",
@@ -4087,7 +4109,7 @@
       "league": "ATP"
     },
     {
-      "rank": 372,
+      "rank": 374,
       "name": "Jie Cui",
       "country": "CHN",
       "countryName": "china",
@@ -4098,7 +4120,29 @@
       "league": "ATP"
     },
     {
-      "rank": 373,
+      "rank": 375,
+      "name": "Max Wiskandt",
+      "country": "GER",
+      "countryName": "germany",
+      "points": 137,
+      "movement": null,
+      "playerKey": "wiskandt",
+      "playerId": "wiskandt",
+      "league": "ATP"
+    },
+    {
+      "rank": 376,
+      "name": "Andrey Chepelev",
+      "country": "RUS",
+      "countryName": "russia",
+      "points": 137,
+      "movement": null,
+      "playerKey": "chepelev-1d3cb",
+      "playerId": "chepelev-1d3cb",
+      "league": "ATP"
+    },
+    {
+      "rank": 377,
       "name": "Mikhail Kukushkin",
       "country": "KAZ",
       "countryName": "kazakhstan",
@@ -4109,29 +4153,7 @@
       "league": "ATP"
     },
     {
-      "rank": 374,
-      "name": "Franco Agamenone",
-      "country": "ITA",
-      "countryName": "italy",
-      "points": 136,
-      "movement": null,
-      "playerKey": "agamenone",
-      "playerId": "agamenone",
-      "league": "ATP"
-    },
-    {
-      "rank": 375,
-      "name": "Karan Singh",
-      "country": "IND",
-      "countryName": "india",
-      "points": 136,
-      "movement": null,
-      "playerKey": "singh-e3612",
-      "playerId": "singh-e3612",
-      "league": "ATP"
-    },
-    {
-      "rank": 376,
+      "rank": 378,
       "name": "Tommaso Compagnucci",
       "country": "ITA",
       "countryName": "italy",
@@ -4142,18 +4164,7 @@
       "league": "ATP"
     },
     {
-      "rank": 377,
-      "name": "Ognjen Milic",
-      "country": "SRB",
-      "countryName": "serbia",
-      "points": 135,
-      "movement": null,
-      "playerKey": "milic-b10f4",
-      "playerId": "milic-b10f4",
-      "league": "ATP"
-    },
-    {
-      "rank": 378,
+      "rank": 379,
       "name": "Eduardo Ribeiro",
       "country": "BRA",
       "countryName": "brazil",
@@ -4161,17 +4172,6 @@
       "movement": null,
       "playerKey": "ribeiro-a7963",
       "playerId": "ribeiro-a7963",
-      "league": "ATP"
-    },
-    {
-      "rank": 379,
-      "name": "Pratap Singh Digvijay",
-      "country": "IND",
-      "countryName": "india",
-      "points": 135,
-      "movement": null,
-      "playerKey": "singh-2e37e",
-      "playerId": "singh-2e37e",
       "league": "ATP"
     },
     {
@@ -4264,17 +4264,6 @@
     },
     {
       "rank": 388,
-      "name": "Pablo Ficovich Juan",
-      "country": "ARG",
-      "countryName": "argentina",
-      "points": 131,
-      "movement": null,
-      "playerKey": "ficovich",
-      "playerId": "ficovich",
-      "league": "ATP"
-    },
-    {
-      "rank": 389,
       "name": "Blaise Bicknell",
       "country": "JAM",
       "countryName": "jamaica",
@@ -4285,7 +4274,29 @@
       "league": "ATP"
     },
     {
+      "rank": 389,
+      "name": "Pablo Ficovich Juan",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 131,
+      "movement": null,
+      "playerKey": "ficovich",
+      "playerId": "ficovich",
+      "league": "ATP"
+    },
+    {
       "rank": 390,
+      "name": "Miguel Tobon",
+      "country": "COL",
+      "countryName": "colombia",
+      "points": 131,
+      "movement": null,
+      "playerKey": "tobon",
+      "playerId": "tobon",
+      "league": "ATP"
+    },
+    {
+      "rank": 391,
       "name": "Tuncay Duran",
       "country": "TUR",
       "countryName": "turkey",
@@ -4296,7 +4307,7 @@
       "league": "ATP"
     },
     {
-      "rank": 391,
+      "rank": 392,
       "name": "Cruz Martin Manzano Juan",
       "country": "ITA",
       "countryName": "italy",
@@ -4304,17 +4315,6 @@
       "movement": null,
       "playerKey": "martin-manzano",
       "playerId": "martin-manzano",
-      "league": "ATP"
-    },
-    {
-      "rank": 392,
-      "name": "Max Wiskandt",
-      "country": "GER",
-      "countryName": "germany",
-      "points": 130,
-      "movement": null,
-      "playerKey": "wiskandt",
-      "playerId": "wiskandt",
       "league": "ATP"
     },
     {
@@ -4330,13 +4330,13 @@
     },
     {
       "rank": 394,
-      "name": "Lui Maxted",
-      "country": "GBR",
-      "countryName": "great britain",
+      "name": "Jack Loge",
+      "country": "BEL",
+      "countryName": "belgium",
       "points": 129,
       "movement": null,
-      "playerKey": "maxted",
-      "playerId": "maxted",
+      "playerKey": "loge",
+      "playerId": "loge",
       "league": "ATP"
     },
     {
@@ -4374,6 +4374,17 @@
     },
     {
       "rank": 398,
+      "name": "Oleksii Krutykh",
+      "country": "UKR",
+      "countryName": "ukraine",
+      "points": 128,
+      "movement": null,
+      "playerKey": "krutykh",
+      "playerId": "krutykh",
+      "league": "ATP"
+    },
+    {
+      "rank": 399,
       "name": "Edward Winter",
       "country": "AUS",
       "countryName": "australia",
@@ -4381,17 +4392,6 @@
       "movement": null,
       "playerKey": "winter-e2184",
       "playerId": "winter-e2184",
-      "league": "ATP"
-    },
-    {
-      "rank": 399,
-      "name": "Miguel Tobon",
-      "country": "COL",
-      "countryName": "colombia",
-      "points": 127,
-      "movement": null,
-      "playerKey": "tobon",
-      "playerId": "tobon",
       "league": "ATP"
     },
     {
@@ -4407,13 +4407,13 @@
     },
     {
       "rank": 401,
-      "name": "Sergey Fomin",
-      "country": "UZB",
-      "countryName": "uzbekistan",
+      "name": "Robert Strombachs",
+      "country": "LAT",
+      "countryName": "latvia",
       "points": 127,
       "movement": null,
-      "playerKey": "fomin",
-      "playerId": "fomin",
+      "playerKey": "strombachs",
+      "playerId": "strombachs",
       "league": "ATP"
     },
     {
@@ -4462,6 +4462,28 @@
     },
     {
       "rank": 406,
+      "name": "Sergi Perez Contri",
+      "country": "ESP",
+      "countryName": "spain",
+      "points": 124,
+      "movement": null,
+      "playerKey": "perez-contri",
+      "playerId": "perez-contri",
+      "league": "ATP"
+    },
+    {
+      "rank": 407,
+      "name": "Lucio Ratti",
+      "country": "ARG",
+      "countryName": "argentina",
+      "points": 123,
+      "movement": null,
+      "playerKey": "ratti-d9413",
+      "playerId": "ratti-d9413",
+      "league": "ATP"
+    },
+    {
+      "rank": 408,
       "name": "Mathys Erhard",
       "country": "FRA",
       "countryName": "france",
@@ -4472,7 +4494,7 @@
       "league": "ATP"
     },
     {
-      "rank": 407,
+      "rank": 409,
       "name": "Semen Pankin",
       "country": "RUS",
       "countryName": "russia",
@@ -4480,28 +4502,6 @@
       "movement": null,
       "playerKey": "pankin",
       "playerId": "pankin",
-      "league": "ATP"
-    },
-    {
-      "rank": 408,
-      "name": "Jack Loge",
-      "country": "BEL",
-      "countryName": "belgium",
-      "points": 122,
-      "movement": null,
-      "playerKey": "loge",
-      "playerId": "loge",
-      "league": "ATP"
-    },
-    {
-      "rank": 409,
-      "name": "Oleksii Krutykh",
-      "country": "UKR",
-      "countryName": "ukraine",
-      "points": 122,
-      "movement": null,
-      "playerKey": "krutykh",
-      "playerId": "krutykh",
       "league": "ATP"
     },
     {
@@ -4539,6 +4539,17 @@
     },
     {
       "rank": 413,
+      "name": "Ognjen Milic",
+      "country": "SRB",
+      "countryName": "serbia",
+      "points": 120,
+      "movement": null,
+      "playerKey": "milic-b10f4",
+      "playerId": "milic-b10f4",
+      "league": "ATP"
+    },
+    {
+      "rank": 414,
       "name": "Blake Ellis",
       "country": "AUS",
       "countryName": "australia",
@@ -4546,17 +4557,6 @@
       "movement": null,
       "playerKey": "ellis-b4efc",
       "playerId": "ellis-b4efc",
-      "league": "ATP"
-    },
-    {
-      "rank": 414,
-      "name": "Izan Almazan Valiente",
-      "country": "ESP",
-      "countryName": "spain",
-      "points": 120,
-      "movement": null,
-      "playerKey": "almazan-valiente",
-      "playerId": "almazan-valiente",
       "league": "ATP"
     },
     {
@@ -4572,17 +4572,6 @@
     },
     {
       "rank": 416,
-      "name": "Eric Vanshelboim",
-      "country": "UKR",
-      "countryName": "ukraine",
-      "points": 119,
-      "movement": null,
-      "playerKey": "vanshelboim",
-      "playerId": "vanshelboim",
-      "league": "ATP"
-    },
-    {
-      "rank": 417,
       "name": "Hiroki Moriya",
       "country": "JPN",
       "countryName": "japan",
@@ -4593,7 +4582,7 @@
       "league": "ATP"
     },
     {
-      "rank": 418,
+      "rank": 417,
       "name": "Thanasi Kokkinakis",
       "country": "AUS",
       "countryName": "australia",
@@ -4604,7 +4593,7 @@
       "league": "ATP"
     },
     {
-      "rank": 419,
+      "rank": 418,
       "name": "Khumoun Sultanov",
       "country": "UZB",
       "countryName": "uzbekistan",
@@ -4615,18 +4604,51 @@
       "league": "ATP"
     },
     {
-      "rank": 420,
-      "name": "Sergi Perez Contri",
-      "country": "ESP",
-      "countryName": "spain",
-      "points": 117,
+      "rank": 419,
+      "name": "Marek Gengel",
+      "country": "CZE",
+      "countryName": "czech republic",
+      "points": 118,
       "movement": null,
-      "playerKey": "perez-contri",
-      "playerId": "perez-contri",
+      "playerKey": "gengel",
+      "playerId": "gengel",
+      "league": "ATP"
+    },
+    {
+      "rank": 420,
+      "name": "Andre Saraiva Dos Santos Paulo",
+      "country": "BRA",
+      "countryName": "brazil",
+      "points": 118,
+      "movement": null,
+      "playerKey": "saraiva-dos-santos",
+      "playerId": "saraiva-dos-santos",
       "league": "ATP"
     },
     {
       "rank": 421,
+      "name": "Eric Vanshelboim",
+      "country": "UKR",
+      "countryName": "ukraine",
+      "points": 118,
+      "movement": null,
+      "playerKey": "vanshelboim",
+      "playerId": "vanshelboim",
+      "league": "ATP"
+    },
+    {
+      "rank": 422,
+      "name": "Alan Magadan",
+      "country": "MEX",
+      "countryName": "mexico",
+      "points": 116,
+      "movement": null,
+      "playerKey": "magadan-68c65",
+      "playerId": "magadan-68c65",
+      "league": "ATP"
+    },
+    {
+      "rank": 423,
       "name": "Li Tu",
       "country": "AUS",
       "countryName": "australia",
@@ -4634,28 +4656,6 @@
       "movement": null,
       "playerKey": "tu-41622",
       "playerId": "tu-41622",
-      "league": "ATP"
-    },
-    {
-      "rank": 422,
-      "name": "Marek Gengel",
-      "country": "CZE",
-      "countryName": "czech republic",
-      "points": 115,
-      "movement": null,
-      "playerKey": "gengel",
-      "playerId": "gengel",
-      "league": "ATP"
-    },
-    {
-      "rank": 423,
-      "name": "Johan Nikles",
-      "country": "SUI",
-      "countryName": "switzerland",
-      "points": 115,
-      "movement": null,
-      "playerKey": "nikles",
-      "playerId": "nikles",
       "league": "ATP"
     },
     {
@@ -4682,17 +4682,28 @@
     },
     {
       "rank": 426,
-      "name": "Fausto Tabacco",
-      "country": "ITA",
-      "countryName": "italy",
+      "name": "Johan Nikles",
+      "country": "SUI",
+      "countryName": "switzerland",
       "points": 115,
       "movement": null,
-      "playerKey": "tabacco",
-      "playerId": "tabacco",
+      "playerKey": "nikles",
+      "playerId": "nikles",
       "league": "ATP"
     },
     {
       "rank": 427,
+      "name": "Ivan Ivanov",
+      "country": "UKR",
+      "countryName": "ukraine",
+      "points": 115,
+      "movement": null,
+      "playerKey": "ivanov-9217e",
+      "playerId": "ivanov-9217e",
+      "league": "ATP"
+    },
+    {
+      "rank": 428,
       "name": "Maxime Chazal",
       "country": "FRA",
       "countryName": "france",
@@ -4703,7 +4714,7 @@
       "league": "ATP"
     },
     {
-      "rank": 428,
+      "rank": 429,
       "name": "Giorgio Tabacco",
       "country": "ITA",
       "countryName": "italy",
@@ -4714,18 +4725,29 @@
       "league": "ATP"
     },
     {
-      "rank": 429,
-      "name": "Lucio Ratti",
-      "country": "ARG",
-      "countryName": "argentina",
+      "rank": 430,
+      "name": "Izan Almazan Valiente",
+      "country": "ESP",
+      "countryName": "spain",
       "points": 113,
       "movement": null,
-      "playerKey": "ratti-d9413",
-      "playerId": "ratti-d9413",
+      "playerKey": "almazan-valiente",
+      "playerId": "almazan-valiente",
       "league": "ATP"
     },
     {
-      "rank": 430,
+      "rank": 431,
+      "name": "Geoffrey Blancaneaux",
+      "country": "FRA",
+      "countryName": "france",
+      "points": 113,
+      "movement": null,
+      "playerKey": "blancaneaux",
+      "playerId": "blancaneaux",
+      "league": "ATP"
+    },
+    {
+      "rank": 432,
       "name": "Olle Wallin",
       "country": "SWE",
       "countryName": "sweden",
@@ -4736,18 +4758,7 @@
       "league": "ATP"
     },
     {
-      "rank": 431,
-      "name": "Alan Magadan",
-      "country": "MEX",
-      "countryName": "mexico",
-      "points": 111,
-      "movement": null,
-      "playerKey": "magadan-68c65",
-      "playerId": "magadan-68c65",
-      "league": "ATP"
-    },
-    {
-      "rank": 432,
+      "rank": 433,
       "name": "Mykyta Mashtakov",
       "country": "UKR",
       "countryName": "ukraine",
@@ -4758,7 +4769,18 @@
       "league": "ATP"
     },
     {
-      "rank": 433,
+      "rank": 434,
+      "name": "Pratap Singh Digvijay",
+      "country": "IND",
+      "countryName": "india",
+      "points": 111,
+      "movement": null,
+      "playerKey": "singh-2e37e",
+      "playerId": "singh-2e37e",
+      "league": "ATP"
+    },
+    {
+      "rank": 435,
       "name": "Moerani Bouzige",
       "country": "AUS",
       "countryName": "australia",
@@ -4769,7 +4791,7 @@
       "league": "ATP"
     },
     {
-      "rank": 434,
+      "rank": 436,
       "name": "Yannik Kelm",
       "country": "GER",
       "countryName": "germany",
@@ -4780,7 +4802,7 @@
       "league": "ATP"
     },
     {
-      "rank": 435,
+      "rank": 437,
       "name": "Alex Marti Pujolras",
       "country": "ESP",
       "countryName": "spain",
@@ -4791,7 +4813,7 @@
       "league": "ATP"
     },
     {
-      "rank": 436,
+      "rank": 438,
       "name": "Luca Staeheli",
       "country": "SUI",
       "countryName": "switzerland",
@@ -4802,7 +4824,7 @@
       "league": "ATP"
     },
     {
-      "rank": 437,
+      "rank": 439,
       "name": "Dhakshineswar Suresh",
       "country": "IND",
       "countryName": "india",
@@ -4813,7 +4835,7 @@
       "league": "ATP"
     },
     {
-      "rank": 438,
+      "rank": 440,
       "name": "Ivan Marrero Curbelo",
       "country": "ESP",
       "countryName": "spain",
@@ -4824,18 +4846,7 @@
       "league": "ATP"
     },
     {
-      "rank": 439,
-      "name": "Oleksandr Ovcharenko",
-      "country": "UKR",
-      "countryName": "ukraine",
-      "points": 108,
-      "movement": null,
-      "playerKey": "ovcharenko-bb3a3",
-      "playerId": "ovcharenko-bb3a3",
-      "league": "ATP"
-    },
-    {
-      "rank": 440,
+      "rank": 441,
       "name": "Dmitry Popko",
       "country": "KAZ",
       "countryName": "kazakhstan",
@@ -4846,7 +4857,7 @@
       "league": "ATP"
     },
     {
-      "rank": 441,
+      "rank": 442,
       "name": "Hernan Casanova",
       "country": "ARG",
       "countryName": "argentina",
@@ -4857,7 +4868,7 @@
       "league": "ATP"
     },
     {
-      "rank": 442,
+      "rank": 443,
       "name": "Luca Castelnuovo",
       "country": "SUI",
       "countryName": "switzerland",
@@ -4868,7 +4879,7 @@
       "league": "ATP"
     },
     {
-      "rank": 443,
+      "rank": 444,
       "name": "Niels Visker",
       "country": "NED",
       "countryName": "netherlands",
@@ -4879,7 +4890,7 @@
       "league": "ATP"
     },
     {
-      "rank": 444,
+      "rank": 445,
       "name": "Gerard Campana Lee",
       "country": "KOR",
       "countryName": "south korea",
@@ -4890,7 +4901,7 @@
       "league": "ATP"
     },
     {
-      "rank": 445,
+      "rank": 446,
       "name": "Sebastian Dominko",
       "country": "SLO",
       "countryName": "slovenia",
@@ -4901,18 +4912,29 @@
       "league": "ATP"
     },
     {
-      "rank": 446,
-      "name": "Andre Saraiva Dos Santos Paulo",
-      "country": "BRA",
-      "countryName": "brazil",
+      "rank": 447,
+      "name": "Oleksandr Ovcharenko",
+      "country": "UKR",
+      "countryName": "ukraine",
       "points": 107,
       "movement": null,
-      "playerKey": "saraiva-dos-santos",
-      "playerId": "saraiva-dos-santos",
+      "playerKey": "ovcharenko-bb3a3",
+      "playerId": "ovcharenko-bb3a3",
       "league": "ATP"
     },
     {
-      "rank": 447,
+      "rank": 448,
+      "name": "Gavin Young",
+      "country": "USA",
+      "countryName": "usa",
+      "points": 106,
+      "movement": null,
+      "playerKey": "young-cae75",
+      "playerId": "young-cae75",
+      "league": "ATP"
+    },
+    {
+      "rank": 449,
       "name": "Oleg Prihodko",
       "country": "UKR",
       "countryName": "ukraine",
@@ -4923,7 +4945,7 @@
       "league": "ATP"
     },
     {
-      "rank": 448,
+      "rank": 450,
       "name": "Louis Wessels",
       "country": "GER",
       "countryName": "germany",
@@ -4934,7 +4956,18 @@
       "league": "ATP"
     },
     {
-      "rank": 449,
+      "rank": 451,
+      "name": "Vadym Ursu",
+      "country": "UKR",
+      "countryName": "ukraine",
+      "points": 104,
+      "movement": null,
+      "playerKey": "ursu-62e97",
+      "playerId": "ursu-62e97",
+      "league": "ATP"
+    },
+    {
+      "rank": 452,
       "name": "Ergi Kirkin",
       "country": "TUR",
       "countryName": "turkey",
@@ -4945,7 +4978,18 @@
       "league": "ATP"
     },
     {
-      "rank": 450,
+      "rank": 453,
+      "name": "Pierluigi Basile",
+      "country": "ITA",
+      "countryName": "italy",
+      "points": 103,
+      "movement": null,
+      "playerKey": "basile-67dd4",
+      "playerId": "basile-67dd4",
+      "league": "ATP"
+    },
+    {
+      "rank": 454,
       "name": "Anton Shepp",
       "country": "NZL",
       "countryName": "new zealand",
@@ -4956,7 +5000,7 @@
       "league": "ATP"
     },
     {
-      "rank": 451,
+      "rank": 455,
       "name": "Pedro Sakamoto",
       "country": "BRA",
       "countryName": "brazil",
@@ -4967,18 +5011,7 @@
       "league": "ATP"
     },
     {
-      "rank": 452,
-      "name": "Arthur Weber",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 102,
-      "movement": null,
-      "playerKey": "weber-173d1",
-      "playerId": "weber-173d1",
-      "league": "ATP"
-    },
-    {
-      "rank": 453,
+      "rank": 456,
       "name": "Niels McDonald",
       "country": "GER",
       "countryName": "germany",
@@ -4989,7 +5022,7 @@
       "league": "ATP"
     },
     {
-      "rank": 454,
+      "rank": 457,
       "name": "Evan Zhu",
       "country": "USA",
       "countryName": "usa",
@@ -5000,7 +5033,7 @@
       "league": "ATP"
     },
     {
-      "rank": 455,
+      "rank": 458,
       "name": "Branko Djuric",
       "country": "SRB",
       "countryName": "serbia",
@@ -5011,7 +5044,29 @@
       "league": "ATP"
     },
     {
-      "rank": 456,
+      "rank": 459,
+      "name": "Kenta Miyoshi",
+      "country": "JPN",
+      "countryName": "japan",
+      "points": 101,
+      "movement": null,
+      "playerKey": "miyoshi-3eaae",
+      "playerId": "miyoshi-3eaae",
+      "league": "ATP"
+    },
+    {
+      "rank": 460,
+      "name": "Johannus Monday",
+      "country": "GBR",
+      "countryName": "great britain",
+      "points": 101,
+      "movement": null,
+      "playerKey": "monday",
+      "playerId": "monday",
+      "league": "ATP"
+    },
+    {
+      "rank": 461,
       "name": "Marko Topo",
       "country": "GER",
       "countryName": "germany",
@@ -5022,7 +5077,7 @@
       "league": "ATP"
     },
     {
-      "rank": 457,
+      "rank": 462,
       "name": "Santiago Rodriguez Taverna",
       "country": "ARG",
       "countryName": "argentina",
@@ -5033,29 +5088,18 @@
       "league": "ATP"
     },
     {
-      "rank": 458,
-      "name": "Ivan Ivanov",
-      "country": "UKR",
-      "countryName": "ukraine",
+      "rank": 463,
+      "name": "Michael Geerts",
+      "country": "BEL",
+      "countryName": "belgium",
       "points": 101,
       "movement": null,
-      "playerKey": "ivanov-9217e",
-      "playerId": "ivanov-9217e",
+      "playerKey": "geerts",
+      "playerId": "geerts",
       "league": "ATP"
     },
     {
-      "rank": 459,
-      "name": "Geoffrey Blancaneaux",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 101,
-      "movement": null,
-      "playerKey": "blancaneaux",
-      "playerId": "blancaneaux",
-      "league": "ATP"
-    },
-    {
-      "rank": 460,
+      "rank": 464,
       "name": "Gabriel Debru",
       "country": "FRA",
       "countryName": "france",
@@ -5066,7 +5110,7 @@
       "league": "ATP"
     },
     {
-      "rank": 461,
+      "rank": 465,
       "name": "Thijs Boogaard",
       "country": "NED",
       "countryName": "netherlands",
@@ -5077,7 +5121,7 @@
       "league": "ATP"
     },
     {
-      "rank": 462,
+      "rank": 466,
       "name": "James Trotter",
       "country": "JPN",
       "countryName": "japan",
@@ -5088,40 +5132,7 @@
       "league": "ATP"
     },
     {
-      "rank": 463,
-      "name": "Nicolae Madaras Dragos",
-      "country": "SWE",
-      "countryName": "sweden",
-      "points": 100,
-      "movement": null,
-      "playerKey": "madaras",
-      "playerId": "madaras",
-      "league": "ATP"
-    },
-    {
-      "rank": 464,
-      "name": "Vadym Ursu",
-      "country": "UKR",
-      "countryName": "ukraine",
-      "points": 100,
-      "movement": null,
-      "playerKey": "ursu-62e97",
-      "playerId": "ursu-62e97",
-      "league": "ATP"
-    },
-    {
-      "rank": 465,
-      "name": "Karim Bennani",
-      "country": "MAR",
-      "countryName": "morocco",
-      "points": 100,
-      "movement": null,
-      "playerKey": "bennani-6d932",
-      "playerId": "bennani-6d932",
-      "league": "ATP"
-    },
-    {
-      "rank": 466,
+      "rank": 467,
       "name": "Garrett Johns",
       "country": "USA",
       "countryName": "usa",
@@ -5132,7 +5143,51 @@
       "league": "ATP"
     },
     {
-      "rank": 467,
+      "rank": 468,
+      "name": "Fausto Tabacco",
+      "country": "ITA",
+      "countryName": "italy",
+      "points": 100,
+      "movement": null,
+      "playerKey": "tabacco",
+      "playerId": "tabacco",
+      "league": "ATP"
+    },
+    {
+      "rank": 469,
+      "name": "Filip Misolic",
+      "country": "AUT",
+      "countryName": "austria",
+      "points": 99,
+      "movement": null,
+      "playerKey": "misolic",
+      "playerId": "misolic",
+      "league": "ATP"
+    },
+    {
+      "rank": 470,
+      "name": "Peter Makk",
+      "country": "HUN",
+      "countryName": "hungary",
+      "points": 99,
+      "movement": null,
+      "playerKey": "makk",
+      "playerId": "makk",
+      "league": "ATP"
+    },
+    {
+      "rank": 471,
+      "name": "Murkel Dellien",
+      "country": "BOL",
+      "countryName": "bolivia",
+      "points": 99,
+      "movement": null,
+      "playerKey": "dellien-e101c",
+      "playerId": "dellien-e101c",
+      "league": "ATP"
+    },
+    {
+      "rank": 472,
       "name": "Quinn Vandecasteele",
       "country": "USA",
       "countryName": "usa",
@@ -5143,7 +5198,7 @@
       "league": "ATP"
     },
     {
-      "rank": 468,
+      "rank": 473,
       "name": "Koki Matsuda",
       "country": "JPN",
       "countryName": "japan",
@@ -5154,18 +5209,7 @@
       "league": "ATP"
     },
     {
-      "rank": 469,
-      "name": "Kenta Miyoshi",
-      "country": "JPN",
-      "countryName": "japan",
-      "points": 97,
-      "movement": null,
-      "playerKey": "miyoshi-3eaae",
-      "playerId": "miyoshi-3eaae",
-      "league": "ATP"
-    },
-    {
-      "rank": 470,
+      "rank": 474,
       "name": "Hamish Stewart",
       "country": "GBR",
       "countryName": "great britain",
@@ -5176,7 +5220,7 @@
       "league": "ATP"
     },
     {
-      "rank": 471,
+      "rank": 475,
       "name": "Karl Poling",
       "country": "USA",
       "countryName": "usa",
@@ -5187,29 +5231,29 @@
       "league": "ATP"
     },
     {
-      "rank": 472,
-      "name": "Michael Geerts",
-      "country": "BEL",
-      "countryName": "belgium",
+      "rank": 476,
+      "name": "Alexandr Binda",
+      "country": "ITA",
+      "countryName": "italy",
       "points": 97,
       "movement": null,
-      "playerKey": "geerts",
-      "playerId": "geerts",
+      "playerKey": "binda",
+      "playerId": "binda",
       "league": "ATP"
     },
     {
-      "rank": 473,
-      "name": "Amit Vales",
-      "country": "ISR",
-      "countryName": "israel",
+      "rank": 477,
+      "name": "Jeff Planinsek Filip",
+      "country": "SLO",
+      "countryName": "slovenia",
       "points": 97,
       "movement": null,
-      "playerKey": "vales",
-      "playerId": "vales",
+      "playerKey": "planinsek",
+      "playerId": "planinsek",
       "league": "ATP"
     },
     {
-      "rank": 474,
+      "rank": 478,
       "name": "Aziz Ouakaa",
       "country": "TUN",
       "countryName": "tunisia",
@@ -5220,7 +5264,18 @@
       "league": "ATP"
     },
     {
-      "rank": 475,
+      "rank": 479,
+      "name": "Karim Bennani",
+      "country": "MAR",
+      "countryName": "morocco",
+      "points": 96,
+      "movement": null,
+      "playerKey": "bennani-6d932",
+      "playerId": "bennani-6d932",
+      "league": "ATP"
+    },
+    {
+      "rank": 480,
       "name": "Andrej Martin",
       "country": "SVK",
       "countryName": "slovakia",
@@ -5231,7 +5286,7 @@
       "league": "ATP"
     },
     {
-      "rank": 476,
+      "rank": 481,
       "name": "Eero Vasa",
       "country": "FIN",
       "countryName": "finland",
@@ -5242,7 +5297,7 @@
       "league": "ATP"
     },
     {
-      "rank": 477,
+      "rank": 482,
       "name": "Trevor Svajda",
       "country": "USA",
       "countryName": "usa",
@@ -5253,7 +5308,18 @@
       "league": "ATP"
     },
     {
-      "rank": 478,
+      "rank": 483,
+      "name": "Daniel Siniakov",
+      "country": "CZE",
+      "countryName": "czech republic",
+      "points": 95,
+      "movement": null,
+      "playerKey": "siniakov",
+      "playerId": "siniakov",
+      "league": "ATP"
+    },
+    {
+      "rank": 484,
       "name": "Maximus Jones",
       "country": "THA",
       "countryName": "thailand",
@@ -5264,7 +5330,7 @@
       "league": "ATP"
     },
     {
-      "rank": 479,
+      "rank": 485,
       "name": "Mitchell Krueger",
       "country": "USA",
       "countryName": "usa",
@@ -5275,29 +5341,18 @@
       "league": "ATP"
     },
     {
-      "rank": 480,
-      "name": "Romain Faucon",
-      "country": "BEL",
-      "countryName": "belgium",
+      "rank": 486,
+      "name": "Amit Vales",
+      "country": "ISR",
+      "countryName": "israel",
       "points": 95,
       "movement": null,
-      "playerKey": "faucon",
-      "playerId": "faucon",
+      "playerKey": "vales",
+      "playerId": "vales",
       "league": "ATP"
     },
     {
-      "rank": 481,
-      "name": "Alexandr Binda",
-      "country": "ITA",
-      "countryName": "italy",
-      "points": 95,
-      "movement": null,
-      "playerKey": "binda",
-      "playerId": "binda",
-      "league": "ATP"
-    },
-    {
-      "rank": 482,
+      "rank": 487,
       "name": "Isaac Becroft",
       "country": "NZL",
       "countryName": "new zealand",
@@ -5308,7 +5363,18 @@
       "league": "ATP"
     },
     {
-      "rank": 483,
+      "rank": 488,
+      "name": "Adrian Oetzbach",
+      "country": "GER",
+      "countryName": "germany",
+      "points": 94,
+      "movement": null,
+      "playerKey": "oetzbach",
+      "playerId": "oetzbach",
+      "league": "ATP"
+    },
+    {
+      "rank": 489,
       "name": "Andrew Fenty",
       "country": "USA",
       "countryName": "usa",
@@ -5319,7 +5385,7 @@
       "league": "ATP"
     },
     {
-      "rank": 484,
+      "rank": 490,
       "name": "Colin Sinclair",
       "country": "N-M",
       "countryName": "n mariana isl ",
@@ -5330,7 +5396,7 @@
       "league": "ATP"
     },
     {
-      "rank": 485,
+      "rank": 491,
       "name": "Joaquin Rodriguez Lorenzo",
       "country": "ARG",
       "countryName": "argentina",
@@ -5341,18 +5407,7 @@
       "league": "ATP"
     },
     {
-      "rank": 486,
-      "name": "Johannus Monday",
-      "country": "GBR",
-      "countryName": "great britain",
-      "points": 93,
-      "movement": null,
-      "playerKey": "monday",
-      "playerId": "monday",
-      "league": "ATP"
-    },
-    {
-      "rank": 487,
+      "rank": 492,
       "name": "Naoya Honda",
       "country": "JPN",
       "countryName": "japan",
@@ -5363,18 +5418,7 @@
       "league": "ATP"
     },
     {
-      "rank": 488,
-      "name": "Jeff Planinsek Filip",
-      "country": "SLO",
-      "countryName": "slovenia",
-      "points": 93,
-      "movement": null,
-      "playerKey": "planinsek",
-      "playerId": "planinsek",
-      "league": "ATP"
-    },
-    {
-      "rank": 489,
+      "rank": 493,
       "name": "Ivan Gakhov",
       "country": "RUS",
       "countryName": "russia",
@@ -5385,7 +5429,18 @@
       "league": "ATP"
     },
     {
-      "rank": 490,
+      "rank": 494,
+      "name": "Nicolae Madaras Dragos",
+      "country": "SWE",
+      "countryName": "sweden",
+      "points": 92,
+      "movement": null,
+      "playerKey": "madaras",
+      "playerId": "madaras",
+      "league": "ATP"
+    },
+    {
+      "rank": 495,
       "name": "Alafia Ayeni",
       "country": "USA",
       "countryName": "usa",
@@ -5396,7 +5451,7 @@
       "league": "ATP"
     },
     {
-      "rank": 491,
+      "rank": 496,
       "name": "Alejandro Hernandez Serrano Juan",
       "country": "MEX",
       "countryName": "mexico",
@@ -5407,7 +5462,7 @@
       "league": "ATP"
     },
     {
-      "rank": 492,
+      "rank": 497,
       "name": "Pedro Vives Marcos",
       "country": "ESP",
       "countryName": "spain",
@@ -5418,29 +5473,29 @@
       "league": "ATP"
     },
     {
-      "rank": 493,
+      "rank": 498,
+      "name": "Romain Faucon",
+      "country": "BEL",
+      "countryName": "belgium",
+      "points": 91,
+      "movement": null,
+      "playerKey": "faucon",
+      "playerId": "faucon",
+      "league": "ATP"
+    },
+    {
+      "rank": 499,
       "name": "Keisuke Saitoh",
       "country": "JPN",
       "countryName": "japan",
-      "points": 91,
+      "points": 90,
       "movement": null,
       "playerKey": "saitoh",
       "playerId": "saitoh",
       "league": "ATP"
     },
     {
-      "rank": 494,
-      "name": "Luca Wiedenmann",
-      "country": "GER",
-      "countryName": "germany",
-      "points": 90,
-      "movement": null,
-      "playerKey": "wiedenmann",
-      "playerId": "wiedenmann",
-      "league": "ATP"
-    },
-    {
-      "rank": 495,
+      "rank": 500,
       "name": "George Loffhagen",
       "country": "GBR",
       "countryName": "great britain",
@@ -5448,61 +5503,6 @@
       "movement": null,
       "playerKey": "loffhagen",
       "playerId": "loffhagen",
-      "league": "ATP"
-    },
-    {
-      "rank": 496,
-      "name": "Felipe Queiroz Miguel Luis",
-      "country": "BRA",
-      "countryName": "brazil",
-      "points": 89,
-      "movement": null,
-      "playerKey": "queiroz-miguel",
-      "playerId": "queiroz-miguel",
-      "league": "ATP"
-    },
-    {
-      "rank": 497,
-      "name": "Daniel Siniakov",
-      "country": "CZE",
-      "countryName": "czech republic",
-      "points": 89,
-      "movement": null,
-      "playerKey": "siniakov",
-      "playerId": "siniakov",
-      "league": "ATP"
-    },
-    {
-      "rank": 498,
-      "name": "Emile Hudd",
-      "country": "GBR",
-      "countryName": "great britain",
-      "points": 89,
-      "movement": null,
-      "playerKey": "hudd",
-      "playerId": "hudd",
-      "league": "ATP"
-    },
-    {
-      "rank": 499,
-      "name": "Constantin Bittoun Kouzmine",
-      "country": "FRA",
-      "countryName": "france",
-      "points": 89,
-      "movement": null,
-      "playerKey": "bittoun-kouzmine",
-      "playerId": "bittoun-kouzmine",
-      "league": "ATP"
-    },
-    {
-      "rank": 500,
-      "name": "Alexander Weis",
-      "country": "ITA",
-      "countryName": "italy",
-      "points": 88,
-      "movement": null,
-      "playerKey": "weis-6ba1c",
-      "playerId": "weis-6ba1c",
       "league": "ATP"
     }
   ]
